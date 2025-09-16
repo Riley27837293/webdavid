@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Expert soundproofing services for residential and commercial properties in the UK." />
+  <meta property="og:title" content="Pro Sound Solutions" />
+  <meta property="og:description" content="Soundproofing services for walls, floors, ceilings, and Part E compliance." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://source.unsplash.com/1600x900/?soundproofing" />
+  <title>Pro Soundproofing LTD | Soundproofing Experts</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  <!-- Font Awesome for Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-pO3sF5nMf8oIxFYu2P3Ghu9Y5U6Bx4cKlHoF0pLvYZhu6KnZxm7b+a2sXwBapm+W76pW2SRNZ3yDYw0NnsMEw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <style>
+    /* Reset and Base */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      color: #333;
+      background-color: #f9f9f9;
+      line-height: 1.6;
+    }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+    a:hover {
+      color: #f04e23;
+    }
+
+    /* Header and Navigation */
+    header {
+      background-color: #111;
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    }
+    header h1 {
+      margin: 0;
+      font-weight: 800;
+      font-size: 1.5rem;
+    }
+    nav a {
+      margin-left: 1.5rem;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      height: 100vh;
+      background: url('https://source.unsplash.com/1600x900/?soundproofing') center center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: white;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-color: rgba(0, 0, 0, 0.55);
+      z-index: 0;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 700px;
+      padding: 0 1rem;
+    }
+    .hero-content h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+      animation: fadeInDown 1s ease forwards;
+      opacity: 0;
+    }
+    .hero-content p {
+      font-size: 1.25rem;
+      margin-bottom: 1.5rem;
+      animation: fadeInUp 1.2s ease forwards;
+      opacity: 0;
+    }
+    .btn {
+      background-color: #f04e23;
+      color: white;
+      padding: 0.85rem 2rem;
+      font-weight: 700;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background-color 0.3s ease;
+      display: inline-block;
+      animation: fadeInUp 1.5s ease forwards;
+      opacity: 0;
+      text-decoration: none;
+    }
+    .btn:hover {
+      background-color: #d3411c;
+    }
+
+    /* Sections */
+    section {
+      max-width: 1100px;
+      margin: 4rem auto;
+      padding: 0 1rem;
+    }
+    h2 {
+      font-size: 2rem;
+      text-align: center;
+      margin-bottom: 2rem;
+      font-weight: 700;
+      color: #111;
+    }
+    p {
+      font-size: 1rem;
+      max-width: 700px;
+      margin: 0 auto 1.5rem;
+      line-height: 1.6;
+    }
+
+    /* Services & Testimonials Grid */
+    .services, .testimonials {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    /* Card */
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+      padding: 1.5rem;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #f04e23;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .card p {
+      margin-bottom: 0;
+      color: #555;
+      font-weight: 400;
+    }
+
+    /* FAQ List */
+    .faq ul {
+      list-style: none;
+      padding-left: 0;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .faq li {
+      background: white;
+      margin-bottom: 1rem;
+      padding: 1rem 1.5rem;
+      border-left: 6px solid #f04e23;
+      box-shadow: 0 1px 7px rgba(0,0,0,0.05);
+      font-weight: 500;
+      line-height: 1.4;
+    }
+
+    /* Contact Form */
+    form {
+      background: white;
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 3px 20px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    form input, form textarea {
+      font-family: inherit;
+      font-size: 1rem;
+      padding: 0.85rem 1rem;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      resize: vertical;
+      transition: border-color 0.3s ease;
+    }
+    form input:focus, form textarea:focus {
+      outline: none;
+      border-color: #f04e23;
+      box-shadow: 0 0 6px rgba(240, 78, 35, 0.5);
+    }
+    form button {
+      background-color: #f04e23;
+      color: white;
+      border: none;
+      padding: 1rem;
+      border-radius: 6px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      font-size: 1.1rem;
+    }
+    form button:hover {
+      background-color: #d3411c;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      margin-top: 4rem;
+    }
+    footer a {
+      color: #f04e23;
+      margin: 0 0.5rem;
+      transition: color 0.3s ease;
+    }
+    footer a:hover {
+      color: #d3411c;
+    }
+    footer p {
+      margin: 0.5rem 0;
+    }
+
+    /* Animations */
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 600px) {
+      .hero-content h1 {
+        font-size: 2.2rem;
+      }
+      .hero-content p {
+        font-size: 1rem;
+      }
+      header {
+        flex-direction: column;
+        gap: 0.75rem;
+        padding: 1rem;
+      }
+      nav a {
+        margin-left: 0.75rem;
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Pro Soundproofing LTD</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#how">How It Works</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" role="banner" aria-label="Pro Sound Solutions Hero">
+    <div class="hero-content">
+      <h1>Ultimate Soundproofing Experts</h1>
+      <p>Quiet your space with professional acoustic solutions tailored for your home or business.</p>
+      <a href="#contact" class="btn" role="button" aria-label="Get a free quote">Get a Free Quote</a>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <h2 id="about-title">About Us</h2>
+    <p>
+      At Pro Soundproofing LTD, we specialise in reducing noise pollution for residential and commercial properties across the UK. Our expert team provides bespoke soundproofing services, ensuring your space remains peaceful and compliant with industry standards.
+    </p>
+  </section>
+
+  <section id="services" aria-labelledby="services-title">
+    <h2 id="services-title">Our Services</h2>
+    <div class="services">
+      <article class="card" aria-label="Soundproofing Walls">
+        <h3><i class="fas fa-door-closed"></i> Soundproofing Walls</h3>
+        <p>Advanced wall insulation to block out external and internal noise effectively.</p>
+      </article>
+      <article class="card" aria-label="Floor Soundproofing">
+        <h3><i class="fas fa-layer-group"></i> Floor Soundproofing</h3>
+        <p>Installation of resilient layers and mats to reduce impact and airborne noise.</p>
+      </article>
+      <article class="card" aria-label="Ceiling Soundproofing">
+        <h3><i class="fas fa-ceiling"></i> Ceiling Soundproofing</h3>
+        <p>Suspended ceilings and acoustic tiles that significantly lower sound transmission.</p>
+      </article>
+      <article class="card" aria-label="Part E Compliance">
+        <h3><i class="fas fa-check-circle"></i> Part E Compliance</h3>
+        <p>Professional services to ensure your building meets UK Building Regulations Part E.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title" class="faq">
+    <h2 id="how-title">How It Works</h2>
+    <ul>
+      <li><strong>1. Free Consultation</strong> – We assess your space and understand your needs.</li>
+      <li><strong>2. Tailored Plan</strong> – You get a clear quote and customized soundproofing plan.</li>
+      <li><strong>3. Professional Installation</strong> – Our trained team completes the job cleanly and efficiently.</li>
+      <li><strong>4. Satisfaction Guaranteed</strong> – We ensure everything meets high acoustic standards.</li>
+    </ul>
+  </section>
+
+  <section id="reviews" aria-labelledby="reviews-title">
+    <h2 id="reviews-title">Customer Reviews</h2>
+    <div class="testimonials" role="list">
+      <article class="card" role="listitem">
+        <p>"Amazing service! My bedroom is now completely silent at night. Couldn’t be happier."</p>
+        <strong>– Amanda L., London</strong>
+      </article>
+      <article class="card" role="listitem">
+        <p>"Very professional and respectful team. Solved a long-standing noise problem in our office."</p>
+        <strong>– John D., Manchester</strong>
+      </article>
+      <article class="card" role="listitem">
+        <p>"They explained everything clearly and the results were better than expected. Highly recommend."</p>
+        <strong>– Rachel K., Birmingham</strong>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Contact Us</h2>
+    <form
+      action="https://formspree.io/f/YOUR_FORMSPREE_ENDPOINT"
+      method="POST"
+      aria-label="Contact form for inquiries"
+      novalidate
+    >
+      <input type="text" name="name" placeholder="Your Name" required aria-required="true" />
+      <input type="email" name="email" placeholder="Your Email" required aria-required="true" />
+      <textarea name="message" rows="5" placeholder="Tell us about your project..." required aria-required="true"></textarea>
+      <button type="submit" class="btn">Send Enquiry</button>
+    </form>
+  </section>
+
+  <footer role="contentinfo">
+    <p>&copy; 2025 Pro Soundproofing LTD. All rights reserved.</p>
+    <p>
+      <a href="mailtro:your example email" aria-label="Email us at info@prosoundsolutions.co.uk">info@prosoundsolutions.co.uk</a> |
+      <a href="tel:+exampl phone number" aria-label="Call us at +44 1234 567890">+44 1234 567890</a>
+    </p>
+    <p>
+      Follow us:
+      <a href="#" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" aria-label="Instagram" target="_blank" rel="noopener noreferrer" style="margin-left: 10px;"><i class="fab fa-instagram"></i></a>
+    </p>
+  </footer>
+
+  <script>
+    // Smooth scrolling handled by CSS scroll-behavior, but fallback for older browsers
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(anchor.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth' });
+          history.pushState(null, null, anchor.getAttribute('href'));
+        }
+      });
+    });
+
+    // Basic form validation
+    document.querySelector('form').addEventListener('submit', e => {
+      const form = e.target;
+      const name = form.querySelector('input[name="name"]');
+      const email = form.querySelector('input[name="email"]');
+      const message = form.querySelector('textarea[name="message"]');
+
+      if (!name.value.trim() || !email.value.trim() || !message.value.trim()) {
+        e.preventDefault();
+        alert('Please fill in all fields before submitting.');
+      } else if (!email.value.match(/^\S+@\S+\.\S+$/)) {
+        e.preventDefault();
+        alert('Please enter a valid email address.');
+      }
+    });
+  </script>
+</body>
+</html>
